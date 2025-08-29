@@ -1,6 +1,0 @@
-*.exe
-*.vscode
-*.txt
-*.sh
-
-build/
